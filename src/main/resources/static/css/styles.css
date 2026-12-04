@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #111827, #374151);
+    color: white;
+    border-radius: 20px;
+    padding: 60px 50px;
+    margin-top: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 700px;
+}
+
+.page-title {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.stat-card {
+    transition: transform 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-number {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.section-card {
+    margin-top: 25px;
+}
+
+.table {
+    vertical-align: middle;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+}
+
+footer {
+    margin-top: 60px;
+    padding: 25px;
+    background: #111827;
+    color: white;
+    text-align: center;
+}
+
+.chart-container {
+    position: relative;
+    height: 450px;
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 35px 25px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .navbar .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .chart-container {
+        height: 350px;
+    }
+}
+
+/* DASHBOARD GYMFIT */
+
+.hero {
+    background: linear-gradient(120deg, #172554, #2563eb);
+}
+
+.quick-link {
+    text-decoration: none;
+    color: #172554;
+}
+
+.quick-card {
+    border: none;
+    border-radius: 14px;
+    transition: all 0.2s ease;
+    height: 100%;
+}
+
+.quick-card:hover {
+    background: #e8efff;
+    transform: translateY(-3px);
+}
+
+.quick-card h5 {
+    font-weight: bold;
+}
+
+.quick-card p {
+    font-size: 14px;
+}
+
+.stat-card {
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.stat-number {
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 35px 25px;
+    }
+}
+
+
+/* NOTIFICACION DE REGISTRO EXITOSO */
+
+.success-toast {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 22px;
+    color: white;
+    background: #16a34a;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    animation: toastEntrada 0.5s ease forwards;
+}
+
+.success-toast .check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background: white;
+    color: #16a34a;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.success-toast.ocultar {
+    animation: toastSalida 0.5s ease forwards;
+}
+
+@keyframes toastEntrada {
+    from {
+        opacity: 0;
+        transform: translateX(120%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes toastSalida {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateX(120%);
+    }
+}
+
+/* Identidad visual final GymFit */
+:root { --gymfit-ink:#101827; --gymfit-blue:#2457d6; --gymfit-lime:#b7f36b; }
+body { background:#f5f7fb; }
+.navbar { background:var(--gymfit-ink)!important; }
+.navbar-brand { font-weight:900; letter-spacing:2px; }
+.hero { position:relative; overflow:hidden; background:linear-gradient(90deg,rgba(10,18,34,.94),rgba(20,48,92,.72)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=85') center/cover; border-radius:24px; padding:68px 54px; }
+.hero h1 { font-size:clamp(2.2rem,5vw,3.7rem); letter-spacing:-1.5px; }
+.hero .badge { color:#13203a!important; }
+.eyebrow { color:var(--gymfit-blue); font-size:.72rem; font-weight:800; letter-spacing:2px; }
+.currency-panel { display:grid; grid-template-columns:1fr minmax(260px,420px); gap:30px; align-items:center; padding:30px; background:#fff; border:1px solid #e6eaf2; border-radius:20px; box-shadow:0 12px 35px rgba(16,24,39,.06); }
+.currency-panel h2 { font-weight:800; }
+.currency-result { font-weight:700; color:#173b9a; }
+.login-page { min-height:100vh; display:grid; place-items:center; padding:24px; background:linear-gradient(135deg,#101827,#173b75); }
+.login-card { width:min(100%,430px); background:#fff; border-radius:24px; padding:38px; box-shadow:0 25px 80px rgba(0,0,0,.25); }
+.brand-mark { width:54px;height:54px;display:grid;place-items:center;background:var(--gymfit-blue);color:#fff;font-weight:900;border-radius:16px;font-size:1.2rem;margin-bottom:18px; }
+.login-card h1 { font-weight:850; letter-spacing:-1px; }
+.login-help { margin-top:22px;padding:14px;background:#f2f5fb;border-radius:12px;font-size:.85rem;line-height:1.8; }
+.api-output { min-height:240px; padding:22px; background:#101827; color:#b7f36b; border-radius:16px; white-space:pre-wrap; overflow:auto; }
+@media(max-width:700px){.currency-panel{grid-template-columns:1fr}.hero{padding:42px 26px}}
